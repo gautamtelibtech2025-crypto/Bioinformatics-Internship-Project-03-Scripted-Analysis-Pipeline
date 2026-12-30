@@ -1,0 +1,3 @@
+# Keep the downloaded NCBI FASTA exactly as supplied.
+data/public_mitochondria.fasta -text -whitespace
+results/01_normalized.fasta text eol=lf
